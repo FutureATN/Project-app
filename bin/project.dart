@@ -1,5 +1,10 @@
-import 'package:project/project.dart' as project;
-
-void main(List<String> arguments) {
-  print('Hello world: ${project.calculate()}!');
+void showAll() {
+  print("Showing all projects...");
+}
+void totalpaid() {
+  print("Calculating total paid...");
+}
+void main() {
+  showAll();
+  totalpaid();
 }
